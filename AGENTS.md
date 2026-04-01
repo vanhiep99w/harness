@@ -11,18 +11,22 @@ harness/
 ├── AGENTS.md                        ← file này — hướng dẫn tổng quan cho agent
 ├── harness.md                       ← tài liệu gốc: định nghĩa, components, best practices, research landscape
 ├── ai-engineering-paradigms.md      ← so sánh Prompt Eng ⊂ Context Eng ⊂ Harness Eng
-├── harness-components-roadmap.md    ← roadmap học 8 phases, ~100 topics (Phase 1→8)
+├── harness-components-roadmap.md    ← roadmap học 8 phases, ~100 topics (Phase 1→8) ✅ ALL COMPLETE
 ├── harness-papers.md                ← danh sách 41 papers liên quan (30 core + extended)
 ├── harness-papers-summary.md        ← tóm tắt chi tiết 8 core papers
-└── papers/                          ← PDF gốc 8 core papers từ arxiv
-    ├── 01-meta-harness.pdf
-    ├── 02-natural-language-agent-harnesses.pdf
-    ├── 03-llm-readiness-harness.pdf
-    ├── 04-autoharness.pdf
-    ├── 05-agentic-harness-compilers.pdf
-    ├── 06-safety-harness-tracking-capabilities.pdf
-    ├── 07-vero-evaluation-harness.pdf
-    └── 08-neuroskill-neuroloop-harness.pdf
+├── harness-knowledge-base-index.md  ← ★ index toàn bộ KB: 26 docs, key insights, quick reference
+├── papers/                          ← PDF gốc 8 core papers từ arxiv
+│   ├── 01-meta-harness.pdf
+│   ├── 02-natural-language-agent-harnesses.pdf
+│   ├── 03-llm-readiness-harness.pdf
+│   ├── 04-autoharness.pdf
+│   ├── 05-agentic-harness-compilers.pdf
+│   ├── 06-safety-harness-tracking-capabilities.pdf
+│   ├── 07-vero-evaluation-harness.pdf
+│   └── 08-neuroskill-neuroloop-harness.pdf
+└── docs/                            ← 26 tài liệu chi tiết (01→26)
+    ├── 01-system-prompt.md          ... 26-future-directions.md
+    └── (xem harness-knowledge-base-index.md cho danh sách đầy đủ)
 ```
 
 ---

@@ -231,11 +231,11 @@
 ✅ Harness design patterns — 10 patterns catalog: Progressive Disclosure, Generator-Evaluator, Sprint Contract, Context Reset, Rejection Sampling, Hierarchical Memory, Hook Injection, Sub-Agent Encapsulation, Self-Optimization, Safety Through Structure
 ✅ Harness anti-patterns — 8 anti-patterns catalog: Framework=Harness, Tool Explosion, Instruction Stuffing, Defensive Accumulation, Monolithic Agent, Prompt-Only Optimization, Ignoring Observability, Framework Lock-in
 
-### 8.3 Future Directions
-⬜ Natural-language harnesses (NLAHs) — harness bằng NL thay code
-⬜ Harness marketplaces — chia sẻ & tái sử dụng harness configs
-⬜ Model-harness co-training — train model trong harness (Cursor)
-⬜ Harness portability — chuyển harness giữa platforms
+### 8.3 Future Directions → [`26-future-directions.md`](docs/26-future-directions.md) *(viết April 2026)*
+✅ Natural-language harnesses (NLAHs) — harness bằng NL thay code, NLAH artifact, IHR runtime, +55% OSWorld
+✅ Harness marketplaces — skill registries (ClawHub, Skills.sh), 4 marketplace layers, supply chain security
+✅ Model-harness co-training — train model trong harness (Cursor Composer 2), self-summarization, co-evolution
+✅ Harness portability — 4 portability levels, MCP (L2), NLAHs (L3), HDL concept, convergence vision
 
 ---
 
